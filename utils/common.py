@@ -1,14 +1,14 @@
-import random
 import string
 from django.utils import timezone
 
 from cases.models.billing import Invoice, TimeEntry
+import secrets
 
 
 def generate_unique_invoice_number():
     while True:
         invoice_number = "".join(
-            random.choices(string.ascii_uppercase + string.digits, k=8)
+            secrets.SystemRandom().choices(string.ascii_uppercase + string.digits, k=8)
         )
         if not Invoice.objects.filter(invoice_number=invoice_number).exists():
             return invoice_number
