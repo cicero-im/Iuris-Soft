@@ -11,7 +11,7 @@ Django==5.1.6
 django-countries==7.6.1
 django-crispy-forms==2.3
 kombu==5.3.5
-pillow==11.1.0
+pillow==12.3.0
 prompt_toolkit==3.0.50
 psycopg2==2.9.10
 PyMuPDF==1.25.3
